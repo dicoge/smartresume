@@ -80,8 +80,8 @@ export default {
     },
     helloWorld: {
       title: 'Hello, World!',
-      subtitle: 'Learn programming through a text adventure',
-      description: 'Help an engineer repair a city computer overrun by bugs. Explore variables, conditions, loops, functions and recursion through a programming-themed text adventure.',
+      subtitle: "Explore and repair a city while learning programming",
+      description: "Help an engineer repair a city computer overrun by bugs. Explore the city, collect command cards and use variables, conditions, loops, functions and recursion to repair machines. The new exploration-based version is currently in private testing.",
     },
     inDevelopment: "In development",
     prototype: "Prototype",
@@ -97,8 +97,8 @@ export default {
     },
     tianmingDaitu: {
       title: "Path of Fated Dice",
-      subtitle: "Xianxia cultivation RPG",
-      description: "A cultivation-themed RPG built in Larch, currently spanning three story arcs and five regions. Explore the map and progress through personal native RPG battles, rise through five cultivation tiers, grow your accessories and take on a five-layer endgame, alongside social features. A new Hall of Techniques card trial rolls a die for an omen, then takes a sword, body or talisman technique into a card-battle run; passing unlocks advanced techniques and Dice Cultivation. Still in private development and testing; some features are still being validated, and the card trial has yet to be confirmed in hands-on play."
+      subtitle: "Cultivation RPG and social multiplayer prototype",
+      description: "A cultivation RPG built in Larch across three story arcs and five regions, with personal native RPG battles, five cultivation tiers, growing accessories and a five-layer endgame. Private social multiplayer testing is available for players on the same channel and map; battles, quests, inventories and saves remain individual. The optional Hall of Techniques card trial is still being validated, alongside ongoing development and balancing.",
     },
     zeroLine: {
       title: "Zero Line",
@@ -107,8 +107,8 @@ export default {
     },
     neonSpins: {
       title: "Neon Spins",
-      subtitle: "Neon slot-machine prototype",
-      description: "An interactive Larch prototype with a neon-lit slot-machine interface, character-led dialogue and a visible mission goal. Shown here in its initial preview state."
+      subtitle: "Neon slot progression prototype",
+      description: "A neon-lit slot progression prototype built in Larch. Spin within each stage to accumulate winnings, then choose one of three abilities after clearing it. Chips and abilities carry into the next stage; winnings boosts stack and larger boards increase the chance of winning. Currently in private testing, with gameplay and balance still being validated.",
     },
     emberMoon: {
       title: "Ember Moon",

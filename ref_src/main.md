@@ -231,10 +231,10 @@ Real-time PC parts price comparison tool aggregating quotes from multiple retail
 **ID:** helloWorld
 **Category:** Game
 **Tags:** Larch, Text Adventure, Programming
-**Subtitle（zh-TW）：** 程式入門文字冒險
-**Subtitle（en）：** Learn programming through a text adventure
-**Description（zh-TW）：** 跟著工程師伊萊修復被墨蟲 Bug 弄壞的城市主機，在故事中認識變數、條件、迴圈、函式與遞迴，把程式基礎化為一場文字冒險。
-**Description（en）：** Help an engineer repair a city computer overrun by bugs. Explore variables, conditions, loops, functions and recursion through a programming-themed text adventure.
+**Subtitle（zh-TW）：** 探索與修機器的程式入門冒險
+**Subtitle（en）：** Explore and repair a city while learning programming
+**Description（zh-TW）：** 跟著工程師伊萊修復被墨蟲 Bug 弄壞的城市主機，探索城市、蒐集指令卡，運用變數、條件、迴圈、函式與遞迴修好機器。新版以探索與實際操作推進，目前為私人測試版。
+**Description（en）：** Help an engineer repair a city computer overrun by bugs. Explore the city, collect command cards and use variables, conditions, loops, functions and recursion to repair machines. The new exploration-based version is currently in private testing.
 
 #### 午夜通行證 / Midnight Passport
 **ID:** midnightPassport
@@ -260,10 +260,10 @@ Real-time PC parts price comparison tool aggregating quotes from multiple retail
 **Category:** Game
 **Tags:** Larch, RPG, Xianxia
 **Status:** inDevelopment
-**Subtitle（zh-TW）：** 修仙題材原生 RPG
-**Subtitle（en）：** Xianxia cultivation RPG
-**Description（zh-TW）：** 以 Larch 製作的修仙 RPG，目前內容涵蓋三段篇章、五個地域。在地圖上探索並以個人原生 RPG 戰鬥推進，歷經五階修為、培養可成長的飾品，最終挑戰五層終局，並搭配社交互動功能。新增功法閣卡牌試煉：擲骰得出卦象，選擇劍、體、符功法挑戰卡牌關卡，通過後可解鎖進階功法與天命骰修。仍在私人開發測試中，部分功能尚在驗證，卡牌試煉也尚待實機遊玩確認。
-**Description（en）：** A cultivation-themed RPG built in Larch, currently spanning three story arcs and five regions. Explore the map and progress through personal native RPG battles, rise through five cultivation tiers, grow your accessories and take on a five-layer endgame, alongside social features. A new Hall of Techniques card trial rolls a die for an omen, then takes a sword, body or talisman technique into a card-battle run; passing unlocks advanced techniques and Dice Cultivation. Still in private development and testing; some features are still being validated, and the card trial has yet to be confirmed in hands-on play.
+**Subtitle（zh-TW）：** 修仙 RPG 與社交同遊試作
+**Subtitle（en）：** Cultivation RPG and social multiplayer prototype
+**Description（zh-TW）：** 以 Larch 製作的修仙 RPG，涵蓋三段篇章、五個地域，結合個人原生 RPG 戰鬥、五階修為、成長飾品與五層終局。已開放私人社交同遊測試：在同頻道、同地圖交流，戰鬥、任務、背包與存檔各自進行。可選的功法閣卡牌試煉仍在驗證，整體尚在開發與平衡調整中。
+**Description（en）：** A cultivation RPG built in Larch across three story arcs and five regions, with personal native RPG battles, five cultivation tiers, growing accessories and a five-layer endgame. Private social multiplayer testing is available for players on the same channel and map; battles, quests, inventories and saves remain individual. The optional Hall of Techniques card trial is still being validated, alongside ongoing development and balancing.
 
 #### 零號回線 / Zero Line
 **ID:** zeroLine
@@ -280,10 +280,10 @@ Real-time PC parts price comparison tool aggregating quotes from multiple retail
 **Category:** Game
 **Tags:** Larch, Interactive Game
 **Status:** prototype
-**Subtitle（zh-TW）：** 霓虹拉霸互動試作
-**Subtitle（en）：** Neon slot-machine prototype
-**Description（zh-TW）：** 以 Larch 製作的互動遊戲試作，結合霓虹拉霸介面、角色對話與任務目標。截圖呈現尚未轉動的初始預覽畫面。
-**Description（en）：** An interactive Larch prototype with a neon-lit slot-machine interface, character-led dialogue and a visible mission goal. Shown here in its initial preview state.
+**Subtitle（zh-TW）：** 霓虹拉霸闖關試作
+**Subtitle（en）：** Neon slot progression prototype
+**Description（zh-TW）：** 以 Larch 製作的霓虹拉霸闖關試作。關卡內持續拉霸、累積獎金，通關後三選一能力，籌碼與能力延續到下一關；獎金加成可疊加，擴大盤面會提高中獎機會。目前為私人測試版，玩法與平衡仍在驗證。
+**Description（en）：** A neon-lit slot progression prototype built in Larch. Spin within each stage to accumulate winnings, then choose one of three abilities after clearing it. Chips and abilities carry into the next stage; winnings boosts stack and larger boards increase the chance of winning. Currently in private testing, with gameplay and balance still being validated.
 
 #### 燼月問仙 / Ember Moon
 **ID:** emberMoon
