@@ -282,8 +282,8 @@ Real-time PC parts price comparison tool aggregating quotes from multiple retail
 **Status:** prototype
 **Subtitle（zh-TW）：** 霓虹拉霸闖關試作
 **Subtitle（en）：** Neon slot progression prototype
-**Description（zh-TW）：** 以 Larch 製作的霓虹拉霸闖關試作。關卡內持續拉霸、累積獎金，通關後三選一能力，籌碼與能力延續到下一關；獎金加成可疊加，擴大盤面會提高中獎機會。目前為私人測試版，玩法與平衡仍在驗證。
-**Description（en）：** A neon-lit slot progression prototype built in Larch. Spin within each stage to accumulate winnings, then choose one of three abilities after clearing it. Chips and abilities carry into the next stage; winnings boosts stack and larger boards increase the chance of winning. Currently in private testing, with gameplay and balance still being validated.
+**Description（zh-TW）：** 以 Larch 製作的霓虹拉霸闖關試作。主遊戲、FREE 與 BONUS 的每一轉結算後，都能挑一張能力，在之後的轉數生效：獎金加成、擴大盤面、提高觸發與中獎機會、主遊戲未中保底退注、加快關卡進度等，部分能力有等級上限。累積獎金達標即進下一關，籌碼與能力一路延續，關卡沒有終點。目前為私人測試版，實機遊玩、存檔與平衡仍待驗證。
+**Description（en）：** A neon-lit slot progression prototype built in Larch. After every settled spin — in the main game, FREE spins or BONUS rounds — you pick an ability that takes effect on later spins: payout boosts, larger boards, better trigger and hit odds, a loss rebate on main-game spins, faster stage progress and more, with some abilities capped. Reach each stage's winnings goal to advance; chips and abilities carry forward through an endless climb. Currently in private testing; hands-on play, saves and balance are still being validated.
 
 #### 燼月問仙 / Ember Moon
 **ID:** emberMoon

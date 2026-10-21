@@ -108,7 +108,7 @@ export default {
     neonSpins: {
       title: "Neon Spins",
       subtitle: "Neon slot progression prototype",
-      description: "A neon-lit slot progression prototype built in Larch. Spin within each stage to accumulate winnings, then choose one of three abilities after clearing it. Chips and abilities carry into the next stage; winnings boosts stack and larger boards increase the chance of winning. Currently in private testing, with gameplay and balance still being validated.",
+      description: "A neon-lit slot progression prototype built in Larch. After every settled spin — in the main game, FREE spins or BONUS rounds — you pick an ability that takes effect on later spins: payout boosts, larger boards, better trigger and hit odds, a loss rebate on main-game spins, faster stage progress and more, with some abilities capped. Reach each stage's winnings goal to advance; chips and abilities carry forward through an endless climb. Currently in private testing; hands-on play, saves and balance are still being validated.",
     },
     emberMoon: {
       title: "Ember Moon",
