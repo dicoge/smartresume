@@ -61,6 +61,12 @@ describe('game explanation', () => {
     })
   })
 
+  it('links 墓下無歸 to its permanent play URL and leaves other game cards unchanged', () => {
+    const games = projects.filter(p => p.category === 'Game')
+    expect(games.find(p => p.id === 'tombNoReturn')?.demo).toBe('https://tombnoreturn.dicoge.com/')
+    expect(games.filter(p => p.demo).map(p => p.id)).toEqual(['tombNoReturn'])
+  })
+
   it('shows the note for All and Game filters only', async () => {
     const wrapper = mount(ProjectsSection, { global: { plugins: [i18n] } })
     const note = () => wrapper.find('[data-testid="game-note"]')

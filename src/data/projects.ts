@@ -155,6 +155,7 @@ export const projects: Project[] = [
       "Deckbuilding"
     ],
     stats: [],
+    demo: "https://tombnoreturn.dicoge.com/",
     status: "inDevelopment"
   },
   {
