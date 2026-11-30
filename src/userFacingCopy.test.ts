@@ -61,10 +61,13 @@ describe('game explanation', () => {
     })
   })
 
-  it('links 墓下無歸 to its permanent play URL and leaves other game cards unchanged', () => {
+  it('links only the games with verified permanent play URLs', () => {
     const games = projects.filter(p => p.category === 'Game')
-    expect(games.find(p => p.id === 'tombNoReturn')?.demo).toBe('https://tombnoreturn.dicoge.com/')
-    expect(games.filter(p => p.demo).map(p => p.id)).toEqual(['tombNoReturn'])
+    expect(Object.fromEntries(games.filter(p => p.demo).map(p => [p.id, p.demo]))).toEqual({
+      borrowedLight: 'https://borrowedlight.dicoge.com/',
+      emberMoon: 'https://embermoon.dicoge.com/',
+      tombNoReturn: 'https://tombnoreturn.dicoge.com/',
+    })
   })
 
   it('shows the note for All and Game filters only', async () => {

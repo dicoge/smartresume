@@ -7,6 +7,7 @@ export const projects: Project[] = [
     category: 'Game',
     tags: ['Larch', 'Point & Click', 'Narrative Puzzle'],
     stats: [],
+    demo: 'https://borrowedlight.dicoge.com/',
   },
   {
     id: 'silentWires',
@@ -95,6 +96,7 @@ export const projects: Project[] = [
       "Visual Novel"
     ],
     stats: [],
+    demo: "https://embermoon.dicoge.com/",
     status: "inDevelopment"
   },
   {
