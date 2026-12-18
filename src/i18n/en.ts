@@ -74,14 +74,14 @@ export default {
       description: "A white-hat hacker dies in a locked room, and a delayed letter reopens the case. Crack Morse code, keyboard-shift, Caesar and hex ASCII clues, check contradictions in the physical evidence and break the suspects' alibis. Three-tier layered hints guide you when stuck without spoiling the answer.",
     },
     dungeonD3: {
-      title: 'DungeonD3: Dice Dungeon',
+      title: 'D20: Dice Dungeon',
       subtitle: 'A D20-powered dungeon adventure',
       description: 'Roll a D20 through five dungeon floors — forgotten tombs, a demon abyss and an ancient forge — trying your luck at altars and treasure chests before facing the Lich King in the Shadow Realm. A pixel-art adventure built around chance-driven choices.',
     },
     helloWorld: {
       title: 'Hello, World!',
       subtitle: "Explore and repair a city while learning programming",
-      description: "Help an engineer repair a city computer overrun by bugs. Explore the city, collect command cards and use variables, conditions, loops, functions and recursion to repair machines. The new exploration-based version is currently in private testing.",
+      description: "Help an engineer repair a city computer overrun by bugs. Explore the city, collect command cards and use variables, conditions, loops, functions and recursion to repair machines. The new version is driven by exploration and hands-on play.",
     },
     inDevelopment: "In development",
     prototype: "Prototype",
