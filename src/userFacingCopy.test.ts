@@ -65,6 +65,9 @@ describe('game explanation', () => {
     const games = projects.filter(p => p.category === 'Game')
     expect(Object.fromEntries(games.filter(p => p.demo).map(p => [p.id, p.demo]))).toEqual({
       borrowedLight: 'https://borrowedlight.dicoge.com/',
+      dungeonD3: 'https://d20.dicoge.com/',
+      helloWorld: 'https://helloworld.dicoge.com/',
+      midnightPassport: 'https://midnight.dicoge.com/',
       emberMoon: 'https://embermoon.dicoge.com/',
       tombNoReturn: 'https://tombnoreturn.dicoge.com/',
     })

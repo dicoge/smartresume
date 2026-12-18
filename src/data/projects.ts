@@ -22,6 +22,7 @@ export const projects: Project[] = [
     category: 'Game',
     tags: ['Larch', 'D20', 'Dungeon Adventure'],
     stats: [],
+    demo: 'https://d20.dicoge.com/',
   },
   {
     id: 'helloWorld',
@@ -29,6 +30,7 @@ export const projects: Project[] = [
     category: 'Game',
     tags: ['Larch', 'Text Adventure', 'Programming'],
     stats: [],
+    demo: 'https://helloworld.dicoge.com/',
   },
   {
     id: "midnightPassport",
@@ -38,7 +40,8 @@ export const projects: Project[] = [
       "Larch",
       "Visual Novel"
     ],
-    stats: []
+    stats: [],
+    demo: "https://midnight.dicoge.com/"
   },
   {
     id: "tenLivesCity",
