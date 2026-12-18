@@ -56,8 +56,8 @@ describe('game explanation', () => {
     expect(games).toHaveLength(15)
     expect(games.every(p => p.tags.includes('Larch'))).toBe(true)
     expect(Object.fromEntries(games.filter(p => p.status).map(p => [p.id, p.status]))).toEqual({
-      tenLivesCity: 'inDevelopment', tianmingDaitu: 'inDevelopment', zeroLine: 'inDevelopment', neonSpins: 'prototype', emberMoon: 'inDevelopment',
-      causeRevocable: 'inDevelopment', underworldLaw: 'inDevelopment', proveNonexistence: 'inDevelopment', lastMerge: 'inDevelopment', tombNoReturn: 'inDevelopment',
+      tenLivesCity: 'inDevelopment', tianmingDaitu: 'inDevelopment', zeroLine: 'inDevelopment', neonSpins: 'prototype',
+      causeRevocable: 'inDevelopment', underworldLaw: 'inDevelopment', proveNonexistence: 'inDevelopment', lastMerge: 'inDevelopment',
     })
   })
 

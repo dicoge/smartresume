@@ -99,8 +99,7 @@ export const projects: Project[] = [
       "Visual Novel"
     ],
     stats: [],
-    demo: "https://embermoon.dicoge.com/",
-    status: "inDevelopment"
+    demo: "https://embermoon.dicoge.com/"
   },
   {
     id: "causeRevocable",
@@ -160,8 +159,7 @@ export const projects: Project[] = [
       "Deckbuilding"
     ],
     stats: [],
-    demo: "https://tombnoreturn.dicoge.com/",
-    status: "inDevelopment"
+    demo: "https://tombnoreturn.dicoge.com/"
   },
   {
     id: 'holoHunter',

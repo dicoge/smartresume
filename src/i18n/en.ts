@@ -138,7 +138,7 @@ export default {
     tombNoReturn: {
       title: "No Return Beneath the Tomb",
       subtitle: "Tomb-exploration card roguelike",
-      description: "An original single-player tomb-exploration card roguelike built in Larch. Descend as one of three explorers — Qi Yuansheng the mechanism surveyor, Tie Sui the guard, or Liu Chendeng the talisman lamp keeper — through seven chapters of tomb chambers and branching encounters, building a deck and collecting relics along the way. Taking burial treasures adds “Tomb Debt” curses to your deck, and the run ends with a choice among three endings. Still in private development and testing; hands-on play and overall balance are still being validated."
+      description: "An original single-player tomb-exploration card roguelike built in Larch. Descend as one of three explorers — Qi Yuansheng the mechanism surveyor, Tie Sui the guard, or Liu Chendeng the talisman lamp keeper — through seven chapters of tomb chambers and branching encounters, building a deck and collecting relics along the way. Taking burial treasures adds “Tomb Debt” curses to your deck, and the run ends with a choice among three endings."
     },
     title: 'Featured Projects',
     subtitle: 'Showcasing my work in game development and web technologies',
